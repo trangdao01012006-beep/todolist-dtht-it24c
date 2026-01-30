@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/todolist-dtht-it24c/static/css/main.cb9235ba.css",
+    "main.js": "/todolist-dtht-it24c/static/js/main.e19031c8.js",
+    "static/js/453.61fd92be.chunk.js": "/todolist-dtht-it24c/static/js/453.61fd92be.chunk.js",
+    "index.html": "/todolist-dtht-it24c/index.html",
+    "main.cb9235ba.css.map": "/todolist-dtht-it24c/static/css/main.cb9235ba.css.map",
+    "main.e19031c8.js.map": "/todolist-dtht-it24c/static/js/main.e19031c8.js.map",
+    "453.61fd92be.chunk.js.map": "/todolist-dtht-it24c/static/js/453.61fd92be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb9235ba.css",
+    "static/js/main.e19031c8.js"
+  ]
+}
