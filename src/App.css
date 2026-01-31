@@ -1,0 +1,116 @@
+body {
+  background: #f2f4f8;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.title {
+  text-align: center;
+  color: #ff4d4f;
+}
+
+.top {
+  display: flex;
+  gap: 10px;
+}
+
+.top input {
+  flex: 1;
+  padding: 8px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.filters button {
+  flex: 1;
+}
+
+.active {
+  border: 2px solid #52c41a;
+  color: #52c41a;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary { background: #1890ff; color: white; }
+.danger { background: #ff4d4f; color: white; }
+.info { background: #1890ff; color: white; }
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialog {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.dialog input {
+  width: 100%;
+  padding: 8px;
+}
+
+.error {
+  border: 2px solid red;
+}
+
+.error-text {
+  color: red;
+  font-size: 12px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.empty {
+  text-align: center;
+  color: gray;
+}
